@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+data/
+checkpoints/
+results/
+temp/
+.env
+.env.*
+*.pt
+*.log
+smoke.json
+verify.json
+STOP
